@@ -240,14 +240,12 @@ class AI developer:
 </div>
 
 ---
-
 ## 🏆 GitHub Trophies
 
-<div align="center">
+<div align="center"> <img src="https://trophy.ryglcloud.net/?username=dharani25007-code&theme=darkhub&column=7&margin-w=8&margin-h=8&no-bg=false&no-frame=false" alt="GitHub Trophies" /> </div>
 
-<img src="https://github-profile-trophy.vercel.app/?username=dharani25007-code&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=2&column=4" />
+---
 
-</div>
 
 ---
 ## 🌐 Connect With Me
@@ -265,7 +263,13 @@ class AI developer:
 
 </div>
 
----
+<div align="center">
+<br/>
+
+<img src="https://img.shields.io/badge/Open%20to-Internship%20%7C%20Collaboration%20%7C%20Opportunities-00B4D8?style=for-the-badge" />
+</br>
+
+
 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4ecdc4,100:0f1117&height=130&section=footer&text=Thanks%20for%20visiting!&fontSize=22&fontColor=ffffff&fontAlignY=65&animation=fadeIn"/>
