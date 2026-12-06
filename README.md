@@ -235,7 +235,9 @@ class AI developer:
 
 <br/><br/>
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=dharani25007-code&bg_color=0d1117&color=4ecdc4&line=4ecdc4&point=ffffff&area=true&area_color=4ecdc420&hide_border=true&radius=8&from=2025-01-01)](https://github.com/dharani25007-code)
+
+[![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=dharani25007-code&bg_color=0d1117&color=4ecdc4&line=4ecdc4&point=ffffff&area=true&hide_border=true)](https://github.com/dharani25007-code)
+
 
 </div>
 
@@ -243,6 +245,8 @@ class AI developer:
 ## 🏆 GitHub Trophies
 
 <div align="center"> <img src="https://trophy.ryglcloud.net/?username=dharani25007-code&theme=darkhub&column=7&margin-w=8&margin-h=8&no-bg=false&no-frame=false" alt="GitHub Trophies" /> </div>
+
+
 
 ---
 
